@@ -4,6 +4,7 @@ description: Tests Discord server rules against realistic edge cases to find loo
 metadata:
   author: infamouskun
   website: https://linktr.ee/infamouskun
+  version: "1.1.0"
 ---
 
 # Discord Rule Stress Test
@@ -28,6 +29,16 @@ If there are no rules yet, ask what the server is for, draft a short starter set
    - **Low:** a wording issue with little practical effect
 5. **Rewrite only what failed.** Short rules are read and long ones are not, so prefer sharper wording to extra rules.
 6. **Retest the rewrite** against the same case, and check that it does not ban something harmless.
+
+## Common rules that fail
+
+Check for these first, because they cause many disputes:
+
+- **"Be nice" or "use common sense":** no test, so every case is a judgment call.
+- **"No NSFW in [channel]":** implies it is allowed everywhere else.
+- **"Mods can ban for any reason":** makes the other rules look optional. Keep staff discretion, but tie it to harm the rules did not foresee.
+- **Perks as exceptions,** such as "boosters can advertise": state the limits, or the perk becomes a loophole.
+- **An age limit below 13:** Discord requires members to be at least 13, and older in some countries. Always rate this High.
 
 ## Lenses
 
@@ -64,10 +75,18 @@ If there are no rules yet, ask what the server is for, draft a short starter set
 [List]
 
 ## Clean copy
-[Full revised rule set, ready to paste]
+[Full revised rule set, ready to paste, under 2,000 characters]
 ```
 
+If a rewrite depends on a choice that belongs to the owner, such as whether AI images are allowed in one channel, mark it `[choose: ...]` and list the choices above the clean copy.
+
 Order findings by severity. Report every high issue, and group minor ones together.
+
+## Posting in Discord
+
+- Discord does not render Markdown tables, so use lists for anything that will be posted.
+- A message holds up to 2,000 characters. Split longer text at a heading or list item and label the parts, such as "1/2".
+- Write member names as plain text, without `@`, so that posting does not ping anyone.
 
 ## Limits
 

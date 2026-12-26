@@ -24,6 +24,11 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-rule-stress-test.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Checks common failing rules first, including age limits below Discord's minimum of 13
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > Find the loopholes in these server rules.
